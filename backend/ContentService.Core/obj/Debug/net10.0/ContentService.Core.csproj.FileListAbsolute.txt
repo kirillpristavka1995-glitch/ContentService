@@ -1,4 +1,3 @@
-C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\appsettings.json
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\ContentService.Core.staticwebassets.endpoints.json
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\ContentService.Core.exe
@@ -34,3 +33,18 @@ C:\Users\User\Documents\ContentService\backend\ContentService.Core\obj\Debug\net
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\obj\Debug\net10.0\ContentService.Core.genruntimeconfig.cache
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\obj\Debug\net10.0\ref\ContentService.Core.dll
 C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Sinks.Console.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\obj\Debug\net10.0\ContentService.Core.sourcelink.json
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.AspNetCore.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Enrichers.Environment.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Enrichers.Process.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Enrichers.Thread.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Exceptions.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Extensions.Hosting.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Extensions.Logging.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Formatting.Compact.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Settings.Configuration.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
+C:\Users\User\Documents\ContentService\backend\ContentService.Core\bin\Debug\net10.0\Serilog.Sinks.File.dll

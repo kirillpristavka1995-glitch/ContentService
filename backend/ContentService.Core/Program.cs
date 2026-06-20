@@ -1,19 +1,38 @@
 using ContentService.Core.Configuration;
 using ContentService.Core.EndpointsSettings;
+using Serilog;
 
-var builder = WebApplication.CreateBuilder(args);
+Log.Logger = new LoggerConfiguration()
+    .WriteTo.Console()
+    .CreateLogger();
 
-builder.Services.AddConfiguration(builder.Configuration);
+try
+{
+    Log.Information("Starting web application");
 
-builder.Services.AddOpenApi();
-builder.Services.AddEndpointsApiExplorer();
+    var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddEndpoints(typeof(Program).Assembly);
+    builder.Services.AddConfiguration(builder.Configuration);
 
-builder.Services.AddSwaggerGen();
+    builder.Services.AddOpenApi();
+    builder.Services.AddEndpointsApiExplorer();
 
-var app = builder.Build();
+    builder.Services.AddEndpoints(typeof(Program).Assembly);
 
-app.Configure();
+    builder.Services.AddSwaggerGen();
 
-app.Run();
+    var app = builder.Build();
+
+    app.Configure();
+
+    app.Run();
+}
+
+catch (Exception ex)
+{
+    Log.Fatal(ex, "Application terminated unexpectedly");
+}
+finally
+{
+    Log.CloseAndFlush();
+}

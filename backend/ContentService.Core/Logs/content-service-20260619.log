@@ -1,0 +1,16 @@
+[2026-06-19 21:31:23.687 +03:00 INF] [Microsoft.Hosting.Lifetime] Now listening on: http://localhost:5125
+[2026-06-19 21:31:23.738 +03:00 INF] [Microsoft.Hosting.Lifetime] Application started. Press Ctrl+C to shut down.
+[2026-06-19 21:31:23.741 +03:00 INF] [Microsoft.Hosting.Lifetime] Hosting environment: Development
+[2026-06-19 21:31:23.742 +03:00 INF] [Microsoft.Hosting.Lifetime] Content root path: C:\Users\User\Documents\ContentService\backend\ContentService.Core
+[2026-06-19 21:31:58.478 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET / responded 404 in 98.5559 ms
+[2026-06-19 21:32:04.229 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger responded 301 in 5.8053 ms
+[2026-06-19 21:32:04.365 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.html responded 200 in 126.7381 ms
+[2026-06-19 21:32:04.421 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.js responded 200 in 1.3961 ms
+[2026-06-19 21:32:04.445 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.css responded 200 in 34.0781 ms
+[2026-06-19 21:32:04.445 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui.css responded 200 in 36.1017 ms
+[2026-06-19 21:32:04.526 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 104.5687 ms
+[2026-06-19 21:32:04.526 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 97.1048 ms
+[2026-06-19 21:32:05.204 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/v1/swagger.json responded 200 in 151.3032 ms
+[2026-06-19 21:32:12.611 +03:00 INF] [ContentService.Core.Features.Lessons.CreateHandler] Creating a new lesson
+[2026-06-19 21:32:14.616 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP POST /api/lessons responded 200 in 2009.1306 ms
+[2026-06-19 21:32:44.904 +03:00 INF] [Microsoft.Hosting.Lifetime] Application is shutting down...
