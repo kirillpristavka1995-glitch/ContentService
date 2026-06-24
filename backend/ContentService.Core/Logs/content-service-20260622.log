@@ -1,0 +1,33 @@
+[2026-06-22 11:35:05.142 +03:00 INF] [Microsoft.Hosting.Lifetime] Now listening on: http://localhost:5125
+[2026-06-22 11:35:05.160 +03:00 INF] [Microsoft.Hosting.Lifetime] Application started. Press Ctrl+C to shut down.
+[2026-06-22 11:35:05.161 +03:00 INF] [Microsoft.Hosting.Lifetime] Hosting environment: Development
+[2026-06-22 11:35:05.161 +03:00 INF] [Microsoft.Hosting.Lifetime] Content root path: C:\Users\User\Documents\ContentService\backend\ContentService.Core
+[2026-06-22 11:35:10.036 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET / responded 404 in 21.4111 ms
+[2026-06-22 11:35:10.095 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /favicon.ico responded 404 in 0.8000 ms
+[2026-06-22 11:35:22.884 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger responded 301 in 1.2867 ms
+[2026-06-22 11:35:22.951 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.html responded 200 in 63.2175 ms
+[2026-06-22 11:35:22.999 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.js responded 200 in 2.0395 ms
+[2026-06-22 11:35:23.012 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.css responded 200 in 15.3239 ms
+[2026-06-22 11:35:23.012 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui.css responded 200 in 18.4979 ms
+[2026-06-22 11:35:23.023 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 27.0375 ms
+[2026-06-22 11:35:23.023 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 27.0241 ms
+[2026-06-22 11:35:23.295 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/favicon-16x16.png responded 200 in 1.2712 ms
+[2026-06-22 11:35:23.378 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/v1/swagger.json responded 200 in 69.5583 ms
+[2026-06-22 11:35:27.728 +03:00 INF] [ContentService.Core.Features.Lessons.CreateHandler] Creating a new lesson
+[2026-06-22 11:35:29.735 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP POST /api/lessons responded 200 in 2012.8267 ms
+[2026-06-22 11:36:01.547 +03:00 INF] [Microsoft.Hosting.Lifetime] Application is shutting down...
+[2026-06-22 13:45:06.761 +03:00 INF] [Microsoft.Hosting.Lifetime] Now listening on: http://localhost:5125
+[2026-06-22 13:45:06.785 +03:00 INF] [Microsoft.Hosting.Lifetime] Application started. Press Ctrl+C to shut down.
+[2026-06-22 13:45:06.786 +03:00 INF] [Microsoft.Hosting.Lifetime] Hosting environment: Development
+[2026-06-22 13:45:06.787 +03:00 INF] [Microsoft.Hosting.Lifetime] Content root path: C:\Users\User\Documents\ContentService\backend\contentservice.core
+[2026-06-22 13:45:09.772 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET / responded 404 in 35.6601 ms
+[2026-06-22 13:45:17.940 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger responded 301 in 1.5426 ms
+[2026-06-22 13:45:18.002 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.html responded 200 in 56.3103 ms
+[2026-06-22 13:45:18.018 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.js responded 200 in 0.4473 ms
+[2026-06-22 13:45:18.025 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/index.css responded 200 in 9.5716 ms
+[2026-06-22 13:45:18.025 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui.css responded 200 in 8.4972 ms
+[2026-06-22 13:45:18.034 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 16.8478 ms
+[2026-06-22 13:45:18.034 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 17.0632 ms
+[2026-06-22 13:45:18.192 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/favicon-32x32.png responded 200 in 0.7393 ms
+[2026-06-22 13:45:18.261 +03:00 INF] [Serilog.AspNetCore.RequestLoggingMiddleware] HTTP GET /swagger/v1/swagger.json responded 200 in 87.0415 ms
+[2026-06-22 13:48:12.999 +03:00 INF] [Microsoft.Hosting.Lifetime] Application is shutting down...
